@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "402168414259",
+    "project_id": "burgerqueen-edf03",
+    "storage_bucket": "burgerqueen-edf03.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:402168414259:android:0376a88b6980e4d4f1a346",
+        "android_client_info": {
+          "package_name": "com.example.projet_application1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABHGqMYGi_KaSPlrSuLII6oSMuK3ToM9I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

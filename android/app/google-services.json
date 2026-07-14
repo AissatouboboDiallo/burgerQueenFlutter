@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1011802376591",
+    "project_id": "forump17-8274d",
+    "storage_bucket": "forump17-8274d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011802376591:android:72d07557c20a2b6f89a3fa",
+        "android_client_info": {
+          "package_name": "com.example.projet_application1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3fiOro9PGPvLWhlFl6AuwWGh2iwGQUtQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011802376591:android:02929a3ac848028389a3fa",
+        "android_client_info": {
+          "package_name": "com.example.projetflutterapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3fiOro9PGPvLWhlFl6AuwWGh2iwGQUtQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
